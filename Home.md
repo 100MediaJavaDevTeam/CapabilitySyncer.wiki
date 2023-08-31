@@ -10,7 +10,7 @@ public ExampleMod(){
 ```
 
 Registering your Sync Packet
-
+(call this wherever you register your packets)
 ```java
-        SimpleEntityCapabilityStatusPacket.registerRetriever(ExampleHolderAttacher.RESOURCE_LOCATION, ExampleHolderAttacher::getHolderUnwrap);
+SimpleEntityCapabilityStatusPacket.registerRetriever(ExampleHolderAttacher.RESOURCE_LOCATION, ExampleHolderAttacher::getHolderUnwrap);
 ```
