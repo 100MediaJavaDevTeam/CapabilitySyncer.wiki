@@ -14,3 +14,12 @@ Registering your Sync Packet
 ```java
 SimpleEntityCapabilityStatusPacket.registerRetriever(ExampleHolderAttacher.RESOURCE_LOCATION, ExampleHolderAttacher::getHolderUnwrap);
 ```
+
+Using your Capability
+```java
+ExampleHolderAttacher.getHolder(example_object).ifPresent(
+  holder -> {
+    holder.getValue();
+    holder.setValue(value);
+  }
+```
