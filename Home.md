@@ -16,6 +16,11 @@ public ExampleMod(){
 ```
 
 ## Registering your Sync Packet
+Register the Packer by calling
+```java
+SimpleEntityCapabilityStatusPacket.register(channel,id)
+```
+
 (call this wherever you register your packets)
 ```java
 SimpleEntityCapabilityStatusPacket.registerRetriever(ExampleHolderAttacher.RESOURCE_LOCATION, ExampleHolderAttacher::getHolderUnwrap);
