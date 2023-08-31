@@ -5,6 +5,6 @@ Registering your Capability
 
 ```
 public ExampleMod(){
-  
+  ExampleHolderAttacher.register();
 }
 ```
