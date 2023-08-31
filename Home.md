@@ -1,12 +1,13 @@
-Welcome to the CapabilitySyncer wiki!
+#Welcome to the CapabilitySyncer wiki!
 
 
-Registering your Capability
 
-Structuring your Capability:
+##Structuring your Capability:
+
 You can find Examples [here](https://github.com/100MediaJavaDevTeam/CapabilitySyncer/tree/1.19.x/src/main/java/dev/_100media/capabilitysyncer/example)
 
 
+##Registering your Capability
 
 ```java
 public ExampleMod(){
@@ -14,13 +15,13 @@ public ExampleMod(){
 }
 ```
 
-Registering your Sync Packet
+##Registering your Sync Packet
 (call this wherever you register your packets)
 ```java
 SimpleEntityCapabilityStatusPacket.registerRetriever(ExampleHolderAttacher.RESOURCE_LOCATION, ExampleHolderAttacher::getHolderUnwrap);
 ```
 
-Using your Capability
+##Using your Capability
 ```java
 ExampleHolderAttacher.getHolder(example_object).ifPresent(
   holder -> {
