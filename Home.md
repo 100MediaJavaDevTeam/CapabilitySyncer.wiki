@@ -22,4 +22,5 @@ ExampleHolderAttacher.getHolder(example_object).ifPresent(
     holder.getValue();
     holder.setValue(value);
   }
+);
 ```
